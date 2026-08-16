@@ -28,7 +28,7 @@ The program covers end-to-end Big Data Engineering, Data Pipeline Design, Cloud 
 
 | Category | Description & Tech Stack | Link |
 | :--- | :--- | :--- |
-| **Distributed Data Processing** | End-to-end Spark job execution on Hadoop YARN cluster with PySpark optimization techniques. | [🔗 View Repository](https://github.com/your-username/spark-hadoop-task) |
+| **Distributed Data Processing** | End-to-end Spark job execution on Hadoop YARN cluster with PySpark optimization techniques. | [🔗 View Repository](https://github.com/Shereen-Mohamed36/spark-hadoop-retail-analytics) |
 | **NoSQL & In-Memory Storage** | Data caching with Redis and unstructured document modeling using MongoDB. | [🔗 View Repository](https://github.com/your-username/nosql-redis-mongodb-task) |
 | **Data Ingestion Pipeline** | Data orchestration and automated ingestion pipelines built using Apache NiFi. | [🔗 View Repository](https://github.com/your-username/nifi-ingestion-pipeline) |
 | **Real-time Streaming** | Event-driven stream processing architecture leveraging Apache Kafka & Spark Streaming. | [🔗 View Repository](https://github.com/your-username/kafka-spark-streaming) |
