@@ -1,4 +1,4 @@
-# Samsung Innovation Campus (SIC) - Big Data Engineering Track
+# Samsung Innovation Campus (SIC) - Big Data Track
 
 Welcome to my central repository for the **Samsung Innovation Campus Big Data Program**. This repository serves as a comprehensive index documenting the curriculum, technical competencies, and standalone repositories for hands-on assignments and capstone projects.
 
